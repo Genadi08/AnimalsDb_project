@@ -1,0 +1,32 @@
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\bin\Debug\AnimalsDb.exe.config
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\bin\Debug\AnimalsDb.exe
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\bin\Debug\AnimalsDb.pdb
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\bin\Debug\EntityFramework.dll
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\bin\Debug\EntityFramework.xml
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.csproj.AssemblyReference.cache
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.Properties.Resources.resources
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.csproj.GenerateResource.cache
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.csproj.CoreCompileInputs.cache
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.csproj.Up2Date
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.exe
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.pdb
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.exe.config
+C:\Users\1212-2\Documents\Генади Колев 11а\AnimalsDb\AnimalsDb\obj\Debug\AnimalsDb.Migrations.FirstMigration.resources
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\bin\Debug\AnimalsDb.exe.config
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\bin\Debug\AnimalsDb.exe
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\bin\Debug\AnimalsDb.pdb
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\bin\Debug\EntityFramework.dll
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\bin\Debug\EntityFramework.xml
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.csproj.AssemblyReference.cache
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.Migrations.FirstMigration.resources
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.Properties.Resources.resources
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.csproj.GenerateResource.cache
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.csproj.CoreCompileInputs.cache
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.csproj.Up2Date
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.exe
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.pdb
+C:\Users\Genata\Desktop\AnimalsDb-main\AnimalsDb\obj\Debug\AnimalsDb.Form1.resources
